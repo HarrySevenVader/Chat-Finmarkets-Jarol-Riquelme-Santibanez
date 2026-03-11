@@ -1,18 +1,36 @@
 .status {
-  margin-bottom: 10px;
-  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 20px;
+  background: rgba(34, 209, 238, 0.08);
+  border: 1px solid rgba(34, 209, 238, 0.2);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.connected .dot {
+  background-color: var(--color-success);
+  box-shadow: 0 0 8px var(--color-success);
+}
+
+.disconnected .dot {
+  background-color: var(--color-danger);
+  box-shadow: 0 0 8px var(--color-danger);
 }
 
 .connected {
-  color: green;
+  color: var(--color-success);
 }
 
 .disconnected {
-  color: red;
-}
-
-.error {
-  color: red;
-  font-size: 0.85rem;
-  margin-left: 8px;
+  color: var(--color-danger);
 }

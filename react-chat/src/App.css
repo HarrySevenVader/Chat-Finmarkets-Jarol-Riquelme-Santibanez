@@ -1,12 +1,55 @@
 html, body {
   margin: 0;
   padding: 0;
-  min-height: 100vh;
-  background-color: #61dafb;
+  height: 100%;
 }
 
-#root {
-  max-width: 820px;
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 880px;
   margin: 0 auto;
-  padding: 2rem 1.5rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.header {
+  flex-shrink: 0;
+  margin-bottom: 1rem;
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.headerBadges {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.headerDivider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(34, 209, 238, 0.2), transparent);
+  margin-top: 0.75rem;
+}
+
+.userBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 20px;
+  background: rgba(34, 209, 238, 0.12);
+  border: 1px solid rgba(34, 209, 238, 0.25);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.userBadgeIcon {
+  font-size: 0.85rem;
 }

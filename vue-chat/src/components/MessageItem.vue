@@ -49,41 +49,55 @@ const getAvatarColor = (name: string): string => {
 .message-item {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
-  margin-bottom: 12px;
+  gap: 0.65rem;
+  padding: 0.6rem 0.75rem;
+  margin-bottom: 0.25rem;
+  border-radius: var(--radius-md);
+  transition: background-color 0.15s ease;
+}
+
+.message-item:hover {
+  background: var(--color-surface-light);
 }
 
 .avatar {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
-  font-weight: bold;
-  font-size: 13px;
+  font-weight: 700;
+  font-size: 0.8rem;
   flex-shrink: 0;
+  letter-spacing: 0.03em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
 .message-header {
   display: flex;
   align-items: baseline;
-  gap: 6px;
+  gap: 0.5rem;
 }
 
 .username {
-  color: #1b3a28;
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 .timestamp {
-  font-size: 0.75rem;
-  color: #2d6a4f;
-  opacity: 0.85;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  opacity: 0.7;
 }
 
 .message-text {
-  margin: 2px 0 0;
-  color: #1b3a28;
+  margin: 0.15rem 0 0;
+  color: var(--color-text);
+  font-size: 0.925rem;
+  line-height: 1.45;
+  word-break: break-word;
 }
 </style>

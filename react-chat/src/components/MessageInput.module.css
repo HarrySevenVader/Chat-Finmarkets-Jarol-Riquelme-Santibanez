@@ -1,13 +1,40 @@
 .inputRow {
   display: flex;
-  gap: 8px;
-  margin-top: 12px;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 1rem 1.25rem;
+  background: rgba(5, 18, 32, 0.6);
+  border-top: 1px solid rgba(34, 209, 238, 0.1);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
 }
 
 .nameInput {
-  width: 120px;
+  width: 140px;
+  flex-shrink: 0;
+  background: var(--color-input-bg);
+  border: 1px solid rgba(34, 209, 238, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 0.7em 0.85em;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.nameInput:focus {
+  border-color: var(--color-accent-bright);
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.12);
 }
 
 .messageInput {
   flex: 1;
+  background: var(--color-input-bg);
+  border: 1px solid rgba(34, 209, 238, 0.35);
+  border-radius: var(--radius-sm);
+  padding: 0.7em 0.85em;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.messageInput:focus {
+  border-color: var(--color-accent-bright);
+  box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.12);
 }

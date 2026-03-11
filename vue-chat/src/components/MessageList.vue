@@ -30,15 +30,40 @@ watch(
 
 <style scoped>
 .message-container {
-  height: 400px;
+  flex: 1;
+  min-height: 350px;
+  max-height: 500px;
   overflow-y: auto;
-  border: 1px solid rgba(0, 0, 0, 0.15);
-  border-radius: 10px;
-  padding: 12px;
-  background: #aaff45;
+  padding: 1rem 1.25rem;
+  background: var(--color-surface);
+  scroll-behavior: smooth;
+}
+
+.message-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.message-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.message-container::-webkit-scrollbar-thumb {
+  background: var(--color-accent-dim);
+  border-radius: 3px;
+}
+
+.message-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(170, 255, 69, 0.3);
 }
 
 .empty {
-  color: #5a8a65;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  font-style: italic;
+  opacity: 0.7;
 }
 </style>

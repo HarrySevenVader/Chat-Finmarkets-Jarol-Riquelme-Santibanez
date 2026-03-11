@@ -1,12 +1,30 @@
 .container {
-  height: 400px;
+  flex: 1;
   overflow-y: auto;
-  border: 1px solid rgba(32, 35, 42, 0.15);
-  border-radius: 10px;
-  padding: 12px;
-  background: #e8f9ff;
+  padding: 1.25rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.container::-webkit-scrollbar {
+  width: 6px;
+}
+.container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+.container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .empty {
-  color: #aab4be;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 0.9rem;
+  opacity: 0.6;
 }

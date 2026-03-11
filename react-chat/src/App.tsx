@@ -1,6 +1,6 @@
 import { useEffect } from "react"
 import './App.css'
-import { useChat } from "./context/ChatContext"
+import { useChat } from "./stores/ChatStore"
 import ConnectionStatus from "./components/ConnectionStatus"
 import ChatWindow from "./components/ChatWindow"
 
@@ -13,12 +13,22 @@ function App() {
   }, [])
 
   return (
-    <>
-      <h1>Chat en tiempo real</h1>
-      <ConnectionStatus />
-      <p>Usuarios conectados: {users}</p>
+    <div className="app">
+      <header className="header">
+        <div className="headerTop">
+          <h1>Chat en tiempo real</h1>
+          <div className="headerBadges">
+            <ConnectionStatus />
+            <div className="userBadge">
+              <span className="userBadgeIcon">👥</span>
+              {users} conectado{users !== 1 ? "s" : ""}
+            </div>
+          </div>
+        </div>
+        <div className="headerDivider" />
+      </header>
       <ChatWindow />
-    </>
+    </div>
   )
 }
 

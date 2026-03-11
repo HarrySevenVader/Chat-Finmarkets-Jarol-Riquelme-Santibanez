@@ -1,7 +1,7 @@
 import type { Message } from "../types/Message"
 import styles from "./MessageItem.module.css"
 
-const AVATAR_COLORS = ["#61dafb", "#e05c5c", "#38a169", "#d97706", "#7c3aed", "#0891b2"]
+const AVATAR_COLORS = ["#e8832a", "#6b7db3", "#e05c5c", "#38a169", "#9b59b6", "#0891b2", "#d97706", "#7c3aed"]
 
 const formatTime = (timestamp: number): string => {
   const date = new Date(timestamp)

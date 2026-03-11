@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { useChat } from "../context/ChatContext"
+import { useChat } from "../stores/ChatStore"
 import styles from "./MessageInput.module.css"
 
 export default function MessageInput() {

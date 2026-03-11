@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react"
-import { useChat } from "../context/ChatContext"
+import { useChat } from "../stores/ChatStore"
 import MessageItem from "./MessageItem"
 import styles from "./MessageList.module.css"
 
