@@ -1,0 +1,13 @@
+.inputRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.nameInput {
+  width: 120px;
+}
+
+.messageInput {
+  flex: 1;
+}
